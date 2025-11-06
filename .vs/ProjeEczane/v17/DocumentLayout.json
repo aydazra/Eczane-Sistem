@@ -1,0 +1,220 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|c:\\users\\hp\\source\\repos\\projeeczane\\projeeczane\\doktorreceteguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|solutionrelative:projeeczane\\doktorreceteguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|c:\\users\\hp\\source\\repos\\projeeczane\\projeeczane\\doktorgirisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|solutionrelative:projeeczane\\doktorgirisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|c:\\users\\hp\\source\\repos\\projeeczane\\projeeczane\\doktorgirisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|solutionrelative:projeeczane\\doktorgirisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|c:\\users\\hp\\source\\repos\\projeeczane\\projeeczane\\ilaceklesil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|solutionrelative:projeeczane\\ilaceklesil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|c:\\users\\hp\\source\\repos\\projeeczane\\projeeczane\\ureticigirisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|solutionrelative:projeeczane\\ureticigirisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|c:\\users\\hp\\source\\repos\\projeeczane\\projeeczane\\ilaceklesil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|solutionrelative:projeeczane\\ilaceklesil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|c:\\users\\hp\\source\\repos\\projeeczane\\projeeczane\\doktorreceteguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|solutionrelative:projeeczane\\doktorreceteguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|c:\\users\\hp\\source\\repos\\projeeczane\\projeeczane\\hastagirisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|solutionrelative:projeeczane\\hastagirisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|c:\\users\\hp\\source\\repos\\projeeczane\\projeeczane\\eczacigirisekrani.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|solutionrelative:projeeczane\\eczacigirisekrani.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|c:\\users\\hp\\source\\repos\\projeeczane\\projeeczane\\sqloperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|solutionrelative:projeeczane\\sqloperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|c:\\users\\hp\\source\\repos\\projeeczane\\projeeczane\\ureticigirisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|solutionrelative:projeeczane\\ureticigirisekrani.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|c:\\users\\hp\\source\\repos\\projeeczane\\projeeczane\\promts\u0131n\u0131f\u0131.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A8408664-C04E-4D2C-9CF2-5B39035D4DD8}|ProjeEczane\\ProjeEczane.csproj|solutionrelative:projeeczane\\promts\u0131n\u0131f\u0131.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DoktorReceteGuncelle.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\DoktorReceteGuncelle.cs",
+              "RelativeDocumentMoniker": "ProjeEczane\\DoktorReceteGuncelle.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\DoktorReceteGuncelle.cs [Tasar\u0131m]",
+              "RelativeToolTip": "ProjeEczane\\DoktorReceteGuncelle.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T14:38:53.812Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DoktorGirisEkrani.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\DoktorGirisEkrani.cs",
+              "RelativeDocumentMoniker": "ProjeEczane\\DoktorGirisEkrani.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\DoktorGirisEkrani.cs",
+              "RelativeToolTip": "ProjeEczane\\DoktorGirisEkrani.cs",
+              "ViewState": "AgIAAMgAAAAAAAAAAADwv80AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T14:42:15.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UreticiGirisEkrani.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\UreticiGirisEkrani.cs",
+              "RelativeDocumentMoniker": "ProjeEczane\\UreticiGirisEkrani.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\UreticiGirisEkrani.cs [Tasar\u0131m]",
+              "RelativeToolTip": "ProjeEczane\\UreticiGirisEkrani.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T14:00:37.324Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HastaGirisEkrani.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\HastaGirisEkrani.cs",
+              "RelativeDocumentMoniker": "ProjeEczane\\HastaGirisEkrani.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\HastaGirisEkrani.cs",
+              "RelativeToolTip": "ProjeEczane\\HastaGirisEkrani.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T16:19:33.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DoktorReceteGuncelle.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\DoktorReceteGuncelle.cs",
+              "RelativeDocumentMoniker": "ProjeEczane\\DoktorReceteGuncelle.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\DoktorReceteGuncelle.cs",
+              "RelativeToolTip": "ProjeEczane\\DoktorReceteGuncelle.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAawIEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T14:38:58.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ilacEkleSil.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\ilacEkleSil.cs",
+              "RelativeDocumentMoniker": "ProjeEczane\\ilacEkleSil.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\ilacEkleSil.cs",
+              "RelativeToolTip": "ProjeEczane\\ilacEkleSil.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAWwLQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T14:12:00.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DoktorGirisEkrani.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\DoktorGirisEkrani.cs",
+              "RelativeDocumentMoniker": "ProjeEczane\\DoktorGirisEkrani.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\DoktorGirisEkrani.cs [Tasar\u0131m]",
+              "RelativeToolTip": "ProjeEczane\\DoktorGirisEkrani.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T14:50:26.013Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ilacEkleSil.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\ilacEkleSil.cs",
+              "RelativeDocumentMoniker": "ProjeEczane\\ilacEkleSil.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\ilacEkleSil.cs [Tasar\u0131m]",
+              "RelativeToolTip": "ProjeEczane\\ilacEkleSil.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T14:05:28.895Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EczaciGirisEkrani.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\EczaciGirisEkrani.Designer.cs",
+              "RelativeDocumentMoniker": "ProjeEczane\\EczaciGirisEkrani.Designer.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\EczaciGirisEkrani.Designer.cs",
+              "RelativeToolTip": "ProjeEczane\\EczaciGirisEkrani.Designer.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAwwHgAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T15:53:17.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SqlOperations.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\SqlOperations.cs",
+              "RelativeDocumentMoniker": "ProjeEczane\\SqlOperations.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\SqlOperations.cs",
+              "RelativeToolTip": "ProjeEczane\\SqlOperations.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwA8AAACPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T12:53:46.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "promtS\u0131n\u0131f\u0131.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\promtS\u0131n\u0131f\u0131.cs",
+              "RelativeDocumentMoniker": "ProjeEczane\\promtS\u0131n\u0131f\u0131.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\promtS\u0131n\u0131f\u0131.cs",
+              "RelativeToolTip": "ProjeEczane\\promtS\u0131n\u0131f\u0131.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T14:13:25.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UreticiGirisEkrani.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\UreticiGirisEkrani.cs",
+              "RelativeDocumentMoniker": "ProjeEczane\\UreticiGirisEkrani.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\ProjeEczane\\ProjeEczane\\UreticiGirisEkrani.cs",
+              "RelativeToolTip": "ProjeEczane\\UreticiGirisEkrani.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwBEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-05T14:03:59.257Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
